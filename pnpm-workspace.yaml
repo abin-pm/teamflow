@@ -1,5 +1,10 @@
 packages:
   - "apps/*"
   - "packages/*"
+
 allowBuilds:
-  unrs-resolver: set this to true or false
+  '@prisma/engines': set this to true or false
+  prisma: set this to true or false
+
+onlyBuiltDependencies:
+  - unrs-resolver
